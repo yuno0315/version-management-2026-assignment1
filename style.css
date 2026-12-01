@@ -10,3 +10,9 @@ h1 {
     font-size: 40px;
     letter-spacing: 3px;
 }
+section {
+    margin: 20px;
+    padding: 15px;
+    background-color: #f0f0f0;
+    border-radius: 10px;
+}
